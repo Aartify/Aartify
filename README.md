@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hey, I'm Aarti Yadav 👩‍💻
+
+🎓 Computer Engineering Student | 2024–2028  
+💻 Aspiring Software Engineer  
+🚀 Exploring AI/ML, Full-Stack Development & Cybersecurity.  
+🌱 Learning, building and growing every day.
+
+**Tech:** Java | Python | React | JavaScript
+
+
 
 <!--
 **Aartify/Aartify** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
